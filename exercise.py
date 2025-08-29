@@ -54,9 +54,11 @@ def find_count(numbers):
 inputs = []
 while True:
     line = input("Enter your numbers: ")
-    if line[0] == "#   ":
+    if not line:
         continue
-    if line.lower()!="done":
+    elif line[0] == "#  ":
+        continue
+    elif line.lower()!="done":
         try:
             inputs.append(float(line))
         except ValueError:
